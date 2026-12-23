@@ -46,36 +46,79 @@ export function ThemeIcon({
 
 export function iconFor(text: string): LucideIcon {
   const value = text.toLowerCase();
-  if (value.includes("bank") || value.includes("loan") || value.includes("credit"))
+  if (
+    value.includes("bank") ||
+    value.includes("loan") ||
+    value.includes("credit")
+  )
     return Banknote;
-  if (value.includes("stock") || value.includes("market") || value.includes("invest") || value.includes("fund"))
+  if (
+    value.includes("stock") ||
+    value.includes("market") ||
+    value.includes("invest") ||
+    value.includes("fund")
+  )
     return BarChart3;
-  if (value.includes("profile") || value.includes("user") || value.includes("team") || value.includes("leadership"))
+  if (
+    value.includes("profile") ||
+    value.includes("user") ||
+    value.includes("team") ||
+    value.includes("leadership")
+  )
     return UserRound;
-  if (value.includes("about") || value.includes("mission") || value.includes("target"))
+  if (
+    value.includes("about") ||
+    value.includes("mission") ||
+    value.includes("target")
+  )
     return Target;
-  if (value.includes("video") || value.includes("youtube") || value.includes("media"))
+  if (
+    value.includes("video") ||
+    value.includes("youtube") ||
+    value.includes("media")
+  )
     return Video;
-  if (value.includes("assistant") || value.includes("ai") || value.includes("smart"))
+  if (
+    value.includes("assistant") ||
+    value.includes("ai") ||
+    value.includes("smart")
+  )
     return Bot;
-  if (value.includes("setting"))
-    return Settings;
-  if (value.includes("security") || value.includes("insurance") || value.includes("safe"))
+  if (value.includes("setting")) return Settings;
+  if (
+    value.includes("security") ||
+    value.includes("insurance") ||
+    value.includes("safe")
+  )
     return ShieldCheck;
-  if (value.includes("business") || value.includes("msme") || value.includes("work"))
+  if (
+    value.includes("business") ||
+    value.includes("msme") ||
+    value.includes("work")
+  )
     return BriefcaseBusiness;
-  if (value.includes("learn") || value.includes("education") || value.includes("student"))
+  if (
+    value.includes("learn") ||
+    value.includes("education") ||
+    value.includes("student")
+  )
     return GraduationCap;
-  if (value.includes("offer") || value.includes("service"))
-    return BadgeCheck;
-  if (value.includes("who") || value.includes("serve") || value.includes("audience"))
+  if (value.includes("offer") || value.includes("service")) return BadgeCheck;
+  if (
+    value.includes("who") ||
+    value.includes("serve") ||
+    value.includes("audience")
+  )
     return UsersRound;
   return Sparkles;
 }
 
 export const stripEmoji = (value: string) =>
   value
-    .replace(/[\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D]/gu, "")
+    .replace(
+      /[\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D]/gu,
+      "",
+    )
     .replace(/^[^A-Za-z0-9]+/, "")
     .trim();
 
@@ -188,9 +231,9 @@ export function Shell({
         <div key={path} className="stagger space-y-14 sm:space-y-16">
           {children}
         </div>
-        <aside className="reveal panel columns-1 gap-8 space-y-2 text-sm text-white/70 md:columns-2 [&_b]:block [&_b]:text-gold">
+        {/* <aside className="reveal panel columns-1 gap-8 space-y-2 text-sm text-white/70 md:columns-2 [&_b]:block [&_b]:text-gold">
           {renderSide(side)}
-        </aside>
+        </aside> */}
         <footer className="relative overflow-hidden rounded-3xl border border-gold/20 bg-gradient-to-br from-panel/95 via-[#151922] to-ink px-6 py-7 shadow-xl shadow-black/25 sm:px-8 sm:py-8">
           <div
             aria-hidden="true"
@@ -242,7 +285,9 @@ export const Foot = ({ line }: { line: string }) => (
     <div className="my-6 h-px bg-gradient-to-r from-transparent via-white/15 to-transparent" />
     <div className="flex flex-col gap-3 text-xs text-white/50 sm:flex-row sm:items-end sm:justify-between">
       <p className="max-w-2xl leading-relaxed">{line}</p>
-      <p className="shrink-0">© 2026 40AKB PRIVATE LIMITED. All rights reserved.</p>
+      <p className="shrink-0">
+        © 2026 40AKB PRIVATE LIMITED. All rights reserved.
+      </p>
     </div>
   </div>
 );
@@ -288,7 +333,9 @@ export const Cards = ({
           <span className="grid size-10 shrink-0 place-items-center rounded-xl border border-gold/20 bg-gold/10">
             <ThemeIcon icon={iconFor(t)} size={18} />
           </span>
-          <h4 className="pt-1 text-base leading-snug text-gold">{stripEmoji(t)}</h4>
+          <h4 className="pt-1 text-base leading-snug text-gold">
+            {stripEmoji(t)}
+          </h4>
         </div>
         {rest.map((r, i) => (
           <p key={i} className="mt-2 text-sm leading-relaxed text-white/70">
