@@ -199,7 +199,7 @@ export function Shell({
           <Link href="/" className="flex items-center gap-3">
             <Image
               src="/assets/logo.png"
-              alt=""
+              alt="40AKB Private Limited"
               width={340}
               height={227}
               className="h-11 w-auto rounded-lg"
@@ -258,7 +258,7 @@ export const Foot = ({ line }: { line: string }) => (
       <Link href="/" className="group flex items-center gap-3">
         <Image
           src="/assets/logo.png"
-          alt=""
+          alt="40AKB Private Limited"
           width={72}
           height={48}
           className="h-12 w-[72px] rounded-lg object-cover ring-1 ring-white/10 transition group-hover:ring-gold/50"
