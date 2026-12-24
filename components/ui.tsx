@@ -1,18 +1,15 @@
 "use client";
-import Link from "next/link";
-import Image from "next/image";
+import Header from "@/components/header";
+import { Footer, FooterFrame } from "@/components/footer";
 import { usePathname } from "next/navigation";
-import { useState, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import {
-  ArrowRight,
   BadgeCheck,
   Banknote,
   BarChart3,
-  BookOpen,
   Bot,
   BriefcaseBusiness,
   GraduationCap,
-  Menu,
   Search,
   Settings,
   ShieldCheck,
@@ -21,7 +18,6 @@ import {
   UserRound,
   UsersRound,
   Video,
-  X,
   type LucideIcon,
 } from "lucide-react";
 
@@ -122,19 +118,6 @@ export const stripEmoji = (value: string) =>
     .replace(/^[^A-Za-z0-9]+/, "")
     .trim();
 
-const NAV = [
-  ["/", "Home"],
-  ["/ai-assistant", "AI Assistant"],
-  ["/learning-hub", "Learning Hub"],
-  ["/eduai", "EduAI"],
-  ["/aiva", "AIVA"],
-  ["/it-ai", "IT & AI"],
-  ["/edtech", "EdTech"],
-  ["/fintech", "FinTech"],
-  ["/about", "About 40AKB"],
-  ["/profile", "Profile"],
-];
-
 type SideInfo = {
   title: string;
   lines?: ReactNode[];
@@ -183,7 +166,6 @@ export function Shell({
   children: ReactNode;
 }) {
   const path = usePathname();
-  const [open, setOpen] = useState(false);
   return (
     <div className="relative isolate overflow-x-clip">
       <div
@@ -194,44 +176,7 @@ export function Shell({
         aria-hidden
         className="pointer-events-none fixed -right-40 bottom-0 -z-10 size-[28rem] animate-drift rounded-full bg-gold/10 blur-3xl [animation-delay:-9s]"
       />
-      <header className="sticky top-0 z-20 border-b border-white/10 bg-ink/85 shadow-lg shadow-black/10 backdrop-blur-2xl">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 px-5 py-3">
-          <Link href="/" className="flex items-center gap-3">
-            <Image
-              src="/assets/logo.png"
-              alt="40AKB Private Limited"
-              width={340}
-              height={227}
-              className="h-11 w-auto rounded-lg"
-              priority
-            />
-            {/* <span className="font-display text-xl font-bold">40AKB</span> */}
-          </Link>
-          <button
-            className="rounded-lg border border-gold/30 px-3 py-1 lg:hidden"
-            aria-expanded={open}
-            onClick={() => setOpen(!open)}
-            aria-label={open ? "Close navigation" : "Open navigation"}
-          >
-            {open ? <X size={20} /> : <Menu size={20} />}
-          </button>
-          <nav
-            className={`${open ? "flex animate-rise rounded-2xl border border-white/10 bg-panel/95 p-3 shadow-xl shadow-black/20" : "hidden"} w-full flex-col gap-1 pt-3 lg:flex lg:w-auto lg:flex-row lg:border-0 lg:bg-transparent lg:p-0 lg:pt-0 lg:shadow-none`}
-          >
-            {NAV.map(([href, label]) => (
-              <Link
-                key={href}
-                href={href}
-                onClick={() => setOpen(false)}
-                aria-current={path === href ? "page" : undefined}
-                className={`relative rounded-full px-4 py-2 text-sm transition after:absolute after:inset-x-4 after:bottom-1 after:h-0.5 after:origin-left after:bg-glow after:transition-transform ${path === href ? "bg-gold/10 text-glow after:scale-x-100" : "text-white/70 after:scale-x-0 hover:bg-white/5 hover:text-white hover:after:scale-x-100"}`}
-              >
-                {label}
-              </Link>
-            ))}
-          </nav>
-        </div>
-      </header>
+      <Header />
       <main className="mx-auto max-w-6xl space-y-14 px-4 py-8 sm:space-y-16 sm:px-6 sm:py-10">
         <div key={path} className="stagger space-y-14 sm:space-y-16">
           {children}
@@ -239,63 +184,13 @@ export function Shell({
         {/* <aside className="reveal panel columns-1 gap-8 space-y-2 text-sm text-white/70 md:columns-2 [&_b]:block [&_b]:text-gold">
           {renderSide(side)}
         </aside> */}
-        <footer className="relative overflow-hidden rounded-3xl border border-gold/20 bg-gradient-to-br from-panel/95 via-[#151922] to-ink px-6 py-7 shadow-xl shadow-black/25 sm:px-8 sm:py-8">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-20 -top-24 size-56 rounded-full bg-gold/10 blur-3xl"
-          />
-          <div className="relative">
-            {footer ?? <Foot line="AI Powered Financial Education Platform" />}
-          </div>
-        </footer>
+        <FooterFrame>
+          {footer ?? <Footer line="AI Powered Financial Education Platform" />}
+        </FooterFrame>
       </main>
     </div>
   );
 }
-export const Foot = ({ line }: { line: string }) => (
-  <div>
-    <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
-      <Link href="/" className="group flex items-center gap-3">
-        <Image
-          src="/assets/logo.png"
-          alt="40AKB Private Limited"
-          width={72}
-          height={48}
-          className="h-12 w-[72px] rounded-lg object-cover ring-1 ring-white/10 transition group-hover:ring-gold/50"
-        />
-        <span>
-          <span className="block text-lg font-bold tracking-wide text-white">
-            40AKB
-          </span>
-          <span className="mt-1 block text-xs font-medium uppercase tracking-[0.2em] text-gold">
-            Learn · Grow · Prosper
-          </span>
-        </span>
-      </Link>
-      <nav
-        aria-label="Footer navigation"
-        className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-white/60"
-      >
-        {NAV.map(([href, label]) => (
-          <Link
-            key={href}
-            href={href}
-            className="transition-colors hover:text-gold"
-          >
-            {label}
-          </Link>
-        ))}
-      </nav>
-    </div>
-    <div className="my-6 h-px bg-gradient-to-r from-transparent via-white/15 to-transparent" />
-    <div className="flex flex-col gap-3 text-xs text-white/50 sm:flex-row sm:items-end sm:justify-between">
-      <p className="max-w-2xl leading-relaxed">{line}</p>
-      <p className="shrink-0">
-        © 2026 40AKB PRIVATE LIMITED. All rights reserved.
-      </p>
-    </div>
-  </div>
-);
 export const Section = ({
   title,
   id,

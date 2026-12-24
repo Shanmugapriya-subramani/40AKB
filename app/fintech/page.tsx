@@ -1,12 +1,13 @@
 "use client";
 import Link from "next/link";
-import { Shell, Section, Cards, Hero, Foot } from "@/components/ui";
+import { Shell, Section, Cards, Hero } from "@/components/ui";
+import { Footer } from "@/components/footer";
 
 export default function FinTech() {
   return (
     <Shell
       side={{ title: "🏦 FinTech", lines: ["Financial education and responsible credit access"] }}
-      footer={<Foot line="40AKB FinTech solutions focused on financial knowledge and inclusion." />}
+      footer={<Footer line="40AKB FinTech solutions focused on financial knowledge and inclusion." />}
     >
       <Hero title="FinTech Solutions">
         <p className="text-xl text-gold">Financial knowledge and responsible access</p>

@@ -1,12 +1,13 @@
 "use client";
 import Link from "next/link";
-import { Shell, Section, Cards, Hero, Foot } from "@/components/ui";
+import { Shell, Section, Cards, Hero } from "@/components/ui";
+import { Footer } from "@/components/footer";
 
 export default function EduAI() {
   return (
     <Shell
       side={{ title: "🎓 EduAI", lines: ["AI-integrated board and competitive exam learning"] }}
-      footer={<Foot line="40AKB EduAI - multilingual, AI-integrated academic learning." />}
+      footer={<Footer line="40AKB EduAI - multilingual, AI-integrated academic learning." />}
     >
       <Hero title="40AKB EduAI">
         <p className="text-xl text-gold">Board & Competitive Examination Intelligence</p>

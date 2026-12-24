@@ -7,10 +7,10 @@ import {
   Cards,
   Pills,
   Hero,
-  Foot,
   ThemeIcon,
   iconFor,
 } from "@/components/ui";
+import { Footer } from "@/components/footer";
 import data from "@/lib/content.json";
 const d = data.home;
 const CATEGORY_DESCRIPTIONS: Record<string, string> = {
@@ -37,7 +37,7 @@ export default function Home() {
         ],
       }}
       footer={
-        <Foot line="40AKB PRIVATE LIMITED focuses on technology, education and financial literacy. This website provides banking and stock market education." />
+        <Footer line="40AKB PRIVATE LIMITED focuses on technology, education and financial literacy. This website provides banking and stock market education." />
       }
     >
       <div>

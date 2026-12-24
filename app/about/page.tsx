@@ -12,8 +12,8 @@ import {
   Section,
   Cards,
   Hero,
-  Foot,
 } from "@/components/ui";
+import { Footer } from "@/components/footer";
 import data from "@/lib/content.json";
 const d = data.about;
 const CONTACT_VALUES = Object.fromEntries(d.contact_details);
@@ -35,7 +35,7 @@ const JOURNEY_STATUSES = [
 export default function About() {
   return (
     <Shell
-      footer={<Foot line="Technology • Education • Financial Literacy" />}
+      footer={<Footer line="Technology • Education • Financial Literacy" />}
       side={{
         title: "🏢 About Page",
         lines: [

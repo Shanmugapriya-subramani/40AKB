@@ -1,12 +1,13 @@
 "use client";
 import Link from "next/link";
-import { Shell, Section, Cards, Hero, Foot } from "@/components/ui";
+import { Shell, Section, Cards, Hero } from "@/components/ui";
+import { Footer } from "@/components/footer";
 
 export default function ITAI() {
   return (
     <Shell
       side={{ title: "💻 IT & AI", lines: ["Software, cloud, AI and automation solutions"] }}
-      footer={<Foot line="40AKB IT & AI solutions for businesses and institutions." />}
+      footer={<Footer line="40AKB IT & AI solutions for businesses and institutions." />}
     >
       <Hero title="IT & AI Solutions">
         <p className="text-xl text-gold">Information Technology & Services</p>

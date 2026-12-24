@@ -1,12 +1,13 @@
 "use client";
 import Link from "next/link";
-import { Shell, Section, Cards, Hero, Foot } from "@/components/ui";
+import { Shell, Section, Cards, Hero } from "@/components/ui";
+import { Footer } from "@/components/footer";
 
 export default function AIVA() {
   return (
     <Shell
       side={{ title: "🎬 AIVA", lines: ["AI-powered animated video learning"] }}
-      footer={<Foot line="40AKB AIVA - AI-powered animated video learning." />}
+      footer={<Footer line="40AKB AIVA - AI-powered animated video learning." />}
     >
       <Hero title="40AKB AIVA">
         <p className="text-xl text-gold">AI-Powered Animated Video Learning</p>

@@ -1,12 +1,13 @@
 "use client";
 import Link from "next/link";
-import { Shell, Section, Cards, Hero, Foot } from "@/components/ui";
+import { Shell, Section, Cards, Hero } from "@/components/ui";
+import { Footer } from "@/components/footer";
 
 export default function EdTech() {
   return (
     <Shell
       side={{ title: "🎓 EdTech", lines: ["Accessible academic and examination preparation"] }}
-      footer={<Foot line="40AKB EdTech solutions for accessible education." />}
+      footer={<Footer line="40AKB EdTech solutions for accessible education." />}
     >
       <Hero title="EdTech Solutions">
         <p className="text-xl text-gold">Accessible, affordable learning</p>
