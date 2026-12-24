@@ -43,24 +43,57 @@ export default function Home() {
       <div>
         <Hero title="40AKB">
           <h2 className="text-lg uppercase tracking-widest text-gold">
-            AI-powered Education, Finance & Technology
+            IT & AI · Education · Finance
           </h2>
-          <p className="font-semibold text-white">Learn • Grow • Prosper</p>
+          <p className="font-semibold text-white">Building intelligence. Transforming possibilities.</p>
           <p>
-            Making Financial Knowledge Simple, Trustworthy, and Accessible for
-            Every Indian. Start navigating your educational journey with smart,
-            localized technology.
+            40AKB Private Limited develops intelligent software and AI solutions
+            for education, finance and businesses. Explore affordable knowledge,
+            responsible financial access and digital innovation without language barriers.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <Link className="btn" href="/learning-hub">
               Start Learning
             </Link>
-            <Link className="ghost" href="/learning-hub">
-              Learning Hub
+            <Link className="ghost" href="/eduai">
+              Explore EduAI
             </Link>
           </div>
         </Hero>
       </div>
+      <Section title="🏢 Three Business Sectors">
+        <div className="stagger grid gap-5 md:grid-cols-3">
+          {[
+            ["IT & AI", "Intelligent software and automation for businesses and educational institutions.", "/it-ai"],
+            ["Education", "Accessible academic and competitive exam preparation for modern learners.", "/edtech"],
+            ["Finance", "Financial knowledge and responsible, regulated access to small-ticket credit.", "/fintech"],
+          ].map(([title, description, href]) => (
+            <Link key={title} href={href} className="card block">
+              <h4 className="text-gold">{title}</h4>
+              <p className="mt-3 text-sm leading-relaxed text-white/65">{description}</p>
+              <span className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-gold">
+                Explore solutions <ArrowRight size={16} />
+              </span>
+            </Link>
+          ))}
+        </div>
+      </Section>
+      <Section title="🚀 AI Products">
+        <div className="stagger grid gap-5 md:grid-cols-2">
+          {[
+            ["40AKB EduAI", "Board and competitive examination intelligence with personalized study materials and assessments.", "/eduai"],
+            ["40AKB AIVA", "AI-powered animated video learning that turns topics and written content into short visual lessons.", "/aiva"],
+          ].map(([title, description, href]) => (
+            <Link key={title} href={href} className="card block">
+              <h4 className="text-gold">{title}</h4>
+              <p className="mt-3 text-sm leading-relaxed text-white/65">{description}</p>
+              <span className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-gold">
+                Explore product <ArrowRight size={16} />
+              </span>
+            </Link>
+          ))}
+        </div>
+      </Section>
       <Section title="📊 Platform Scalability">
         <div className="stagger grid grid-cols-2 gap-4 xl:grid-cols-4">
           {d.stats.map((s) => (

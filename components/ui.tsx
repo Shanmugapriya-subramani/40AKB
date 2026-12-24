@@ -126,6 +126,11 @@ const NAV = [
   ["/", "Home"],
   ["/ai-assistant", "AI Assistant"],
   ["/learning-hub", "Learning Hub"],
+  ["/eduai", "EduAI"],
+  ["/aiva", "AIVA"],
+  ["/it-ai", "IT & AI"],
+  ["/edtech", "EdTech"],
+  ["/fintech", "FinTech"],
   ["/about", "About 40AKB"],
   ["/profile", "Profile"],
 ];

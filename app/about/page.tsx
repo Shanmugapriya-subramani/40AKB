@@ -53,16 +53,14 @@ export default function About() {
     >
       <Hero title="🏢 About 40AKB">
         <p className="text-xl text-gold">
-          Technology • Education • Financial Knowledge
+          IT & AI • EdTech • FinTech
         </p>
         <p>
-          40AKB PRIVATE LIMITED is a technology, education and financial
-          literacy company focused on AI, software, digital learning and
-          financial technology. Our business scope includes the seven objectives
-          in our Memorandum of Association, together with stock market and
-          banking education. This website is a financial education MVP; other
-          services are business objectives and may be introduced subject to
-          readiness and applicable approvals.
+          40AKB PRIVATE LIMITED is a software and AI technology company developing
+          intelligent solutions for education, finance and businesses. Our mission
+          is to make education affordable, simplify banking and stock market
+          knowledge, support responsible microloan facilitation and use AI to
+          break language barriers. The company is based in Dhanbad, Jharkhand.
         </p>
         <div className="flex flex-wrap justify-center gap-3">
           <a className="btn" href="#mission">
