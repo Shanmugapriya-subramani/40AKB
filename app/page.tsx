@@ -58,6 +58,9 @@ export default function Home() {
             <Link className="ghost" href="/eduai">
               Explore EduAI
             </Link>
+            <Link className="ghost" href="/lp">
+              40AKB overview
+            </Link>
           </div>
         </Hero>
       </div>
