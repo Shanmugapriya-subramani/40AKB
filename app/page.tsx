@@ -15,15 +15,12 @@ import data from "@/lib/content.json";
 const d = data.home;
 const CATEGORY_DESCRIPTIONS: Record<string, string> = {
   Banking: "Accounts, deposits, digital payments and everyday banking.",
-  "Stock Market":
-    "Market basics, mutual funds, SIPs and investment concepts.",
+  "Stock Market": "Market basics, mutual funds, SIPs and investment concepts.",
   "Personal Finance":
     "Build confidence in budgeting, saving and financial planning.",
-  Insurance:
-    "Understand coverage, premiums and choosing suitable protection.",
+  Insurance: "Understand coverage, premiums and choosing suitable protection.",
   Loans: "Learn about credit, EMIs and responsible borrowing.",
-  "Govt Schemes":
-    "Discover public benefit programs and eligibility basics.",
+  "Govt Schemes": "Discover public benefit programs and eligibility basics.",
 };
 
 export default function Home() {
@@ -45,11 +42,14 @@ export default function Home() {
           <h2 className="text-lg uppercase tracking-widest text-gold">
             IT & AI · Education · Finance
           </h2>
-          <p className="font-semibold text-white">Building intelligence. Transforming possibilities.</p>
+          <p className="font-semibold text-white">
+            Building intelligence. Transforming possibilities.
+          </p>
           <p>
             40AKB Private Limited develops intelligent software and AI solutions
             for education, finance and businesses. Explore affordable knowledge,
-            responsible financial access and digital innovation without language barriers.
+            responsible financial access and digital innovation without language
+            barriers.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <Link className="btn" href="/learning-hub">
@@ -58,22 +58,33 @@ export default function Home() {
             <Link className="ghost" href="/eduai">
               Explore EduAI
             </Link>
-            <Link className="ghost" href="/lp">
-              40AKB overview
-            </Link>
           </div>
         </Hero>
       </div>
       <Section title="🏢 Three Business Sectors">
         <div className="stagger grid gap-5 md:grid-cols-3">
           {[
-            ["IT & AI", "Intelligent software and automation for businesses and educational institutions.", "/it-ai"],
-            ["Education", "Accessible academic and competitive exam preparation for modern learners.", "/edtech"],
-            ["Finance", "Financial knowledge and responsible, regulated access to small-ticket credit.", "/fintech"],
+            [
+              "IT & AI",
+              "Intelligent software and automation for businesses and educational institutions.",
+              "/it-ai",
+            ],
+            [
+              "Education",
+              "Accessible academic and competitive exam preparation for modern learners.",
+              "/edtech",
+            ],
+            [
+              "Finance",
+              "Financial knowledge and responsible, regulated access to small-ticket credit.",
+              "/fintech",
+            ],
           ].map(([title, description, href]) => (
             <Link key={title} href={href} className="card block">
               <h4 className="text-gold">{title}</h4>
-              <p className="mt-3 text-sm leading-relaxed text-white/65">{description}</p>
+              <p className="mt-3 text-sm leading-relaxed text-white/65">
+                {description}
+              </p>
               <span className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-gold">
                 Explore solutions <ArrowRight size={16} />
               </span>
@@ -84,12 +95,22 @@ export default function Home() {
       <Section title="🚀 AI Products">
         <div className="stagger grid gap-5 md:grid-cols-2">
           {[
-            ["40AKB EduAI", "Board and competitive examination intelligence with personalized study materials and assessments.", "/eduai"],
-            ["40AKB AIVA", "AI-powered animated video learning that turns topics and written content into short visual lessons.", "/aiva"],
+            [
+              "40AKB EduAI",
+              "Board and competitive examination intelligence with personalized study materials and assessments.",
+              "/eduai",
+            ],
+            [
+              "40AKB AIVA",
+              "AI-powered animated video learning that turns topics and written content into short visual lessons.",
+              "/aiva",
+            ],
           ].map(([title, description, href]) => (
             <Link key={title} href={href} className="card block">
               <h4 className="text-gold">{title}</h4>
-              <p className="mt-3 text-sm leading-relaxed text-white/65">{description}</p>
+              <p className="mt-3 text-sm leading-relaxed text-white/65">
+                {description}
+              </p>
               <span className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-gold">
                 Explore product <ArrowRight size={16} />
               </span>

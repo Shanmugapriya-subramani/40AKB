@@ -24,7 +24,6 @@ const FOOTER_LINK_GROUPS = [
   {
     title: "Company",
     links: [
-      ["/lp", "Overview"],
       ["/", "Home"],
       ["/about", "About 40AKB"],
       ["/profile", "Profile"],
